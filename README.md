@@ -1,0 +1,1 @@
+Another something that is not working. I;m sick of it and fuck this, I'm moving to the bigger AI clone type Shiii, and I even complete the half of the playlist in just one day so I count it as a green pass to skip this shiii and move on to bigger once
